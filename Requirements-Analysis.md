@@ -17,7 +17,7 @@ For the backend we needed to build some interaction with a Mocked API. We were i
 
 With [MockApi](mockapi.io) we finally found a simple solution to `'GET' 'POST' 'PUT' 'DELETE'` contents of a JSON file via custom code within Bootstrap. The provide fake API endpoint was easy to implement but coding the method to CRUD our data presented a challenge. A disadvantage of this solution is that the starting data has to be manually reset after a user walks through the demonstrator website.
 
-### Code Example for `GET` command on "My Reservations" page
+### Example for `GET` command on "My Reservations" page
 
 > <div class="container">
         <table class="table table-bordered table-striped">
@@ -53,3 +53,24 @@ With [MockApi](mockapi.io) we finally found a simple solution to `'GET' 'POST' '
             }
         </script>
     </div>
+
+### Example for `DELETE` and `PUT` commands on "My Reservations" Page (OnBtnClick
+> <a class="btn btn-primary" onclick="cancellation(); cancellation2()" role="button">Cancel Reservation</a>
+        <script>
+        function cancellation () {	
+					var xmlhttp = new XMLHttpRequest();
+					xmlhttp.open("DELETE", "https://5fef42a7ba7b3f0017faeb3e.mockapi.io/main/1", true);
+					xmlhttp.send();           
+                     }
+        function cancellation2 () {	
+		            var xmlhttp = new XMLHttpRequest();
+		            var params = 'date='+'11.03.2021'+'&time='+'11H00'+'&court='+'1';
+
+		            xmlhttp.open('PUT', 'http://5fef42a7ba7b3f0017faeb3e.mockapi.io/cancelled/1', true);
+		            xmlhttp.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+
+	
+xmlhttp.send(params);
+window.open("4 - Cancellation Confirmation.html")
+        }
+        </script>
