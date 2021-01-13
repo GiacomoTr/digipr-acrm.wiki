@@ -15,7 +15,7 @@ Our Bootstrap Design can be found here:
 
 For the backend we needed to build some interaction with a Mocked API. We were introduced to a variety of different API mocking solutions and even discussed an alternative of using a more visual automation workflow on platforms like [Integromat](https://www.integromat.com/en/) or [Zapier](https://zapier.com/). 
 
-With [MockApi](mockapi.io) we finally found a simple solution to `'GET' 'POST' 'PUT' 'DELETE'` contents of a JSON file via custom code within Bootstrap. The provide fake API endpoint was easy to implement but coding the function to CRUD our data presented a challenge. A disadvantage of this solution is that the starting data has to be manually reset after a user walks through the demonstrator website.
+With [MockApi](mockapi.io) we finally found a simple solution to `'GET' 'POST' 'PUT' 'DELETE'` contents of a JSON file via custom code within Bootstrap. The provided fake API endpoint was easy to implement but coding the function to CRUD our data presented a challenge. A disadvantage of this solution is that the starting data has to be manually reset after a user walks through the demonstrator website.
 
 ### Example for `GET` command on "My Reservations" page
 
