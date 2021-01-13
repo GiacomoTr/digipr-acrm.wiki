@@ -54,6 +54,8 @@ With [MockApi](mockapi.io) we finally found a simple solution to `'GET' 'POST' '
         </script>
     </div>
 
+***
+
 ### Example for `DELETE` and `PUT` commands on "My Reservations" Page (OnBtnClick
 > <a class="btn btn-primary" onclick="cancellation(); cancellation2()" role="button">Cancel Reservation</a>
         <script>
