@@ -1,4 +1,4 @@
-After the class had stated some concerns about their abilities to fulfill the original project requirements, the lecturers gave us another option. Instead of delivering a fully working IT project, they proposed a demonstrator option using a mocked API and backend. 
+After the class had stated some concerns about their abilities to fulfill the original project requirements, the lecturers gave us another option. Instead of delivering a fully working web app, they proposed a demonstrator option using a mocked API as backend. 
 
 Since the project group consisted of students with a business and economics background, which are not as code-savvy, the choice was quickly made do build a demonstrator. The requirements for the demonstrator were similar to the original project outline regarding the frontend but had significant simplifications for the backend.
 
@@ -11,3 +11,5 @@ In our case, Bootstrap was used within the software [Bootstrap Studio](https://b
 ### Backend / Mock API
 
 For the backend we needed to build some interaction with a Mocked API. We were introduced to a variety of different API mocking solutions and even discussed an alternative of using a more visual automation workflow on platforms like [Integromat](https://www.integromat.com/en/) or [Zapier](https://zapier.com/). 
+
+With [MockApi](mockapi.io) we finally found a simple solution to 'GET' 'POST' 'PUT' 'DELETE' contents of a JSON file via custom code within Bootstrap. The provide fake API endpoint was easy to implement but coding the method to CRUD our data presented a challenge. A disadvantage of this solution is that the starting data has to be manually reset after a user walks through the demonstrator website.
