@@ -36,6 +36,20 @@ The foundation of the project cooperation plan was built on pillars like goals, 
 ### Meetings
 ![project-plan](https://github.com/GiacomoTr/digipr-acrm/blob/static-web/Meetings.png)
 
-The meeting content was defined beforehand and the target for the next meeting was always defined by the end of a meeting. One could say we worked in an extended form of Scrum with longer intervals which got shorter towards the end of the project. The communication has taken place in Microsoft Teams, which provided many additional functionalities beside the meeting function like the Project Planner, Wiki and a centralized document filing system. 
+The meeting content was defined beforehand and the target for the next meeting was always defined by the end of a meeting. One could say we worked in an extended form of Scrum with longer intervals which got shorter towards the end of the project. The communication has taken place in Microsoft Teams, which provided many additional functionalities beside the meeting function like the Project Planner, Wiki and a centralized document filing system.
+
+## Information and Research
+
+The information gathering was split into different phases, which accompanied us throughout the entire project. Once the project scope was defined, the following research steps were initiated: 
+
+-	Defining the insufficient knowledge areas
+-	Preliminary search for information/Literature
+-	Selecting suitable applications
+-	Research about the applications features/functions
+-	In-depth research based on tasks and problems at hand
+-	Deployment process research
+
+The platforms which we took advantage of and offered us the most content were among others the Moodle platform, the direct communication with the teachers, various literature about internet technologies and important to mention the internet itself with various videos, forums and help-sites like stack overflow or w3schools. 
+
 
 
