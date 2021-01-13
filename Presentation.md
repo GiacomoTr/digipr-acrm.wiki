@@ -1,5 +1,5 @@
-Giaco
+Our presentation video is available on Youtube following the link below:
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=Pb4wfptMgTQ&feature
-" target="_blank"><img src="http://img.youtube.com/vi/Pb4wfptMgTQ&feature/0.jpg" 
-alt="Presentation Video" width="240" height="180" border="10" /></a>
+https://www.youtube.com/watch?v=Pb4wfptMgTQ&feature=youtu.be
+
+![Presentation Thumbnail](https://github.com/GiacomoTr/digipr-acrm/blob/static-web/static/assets/img/windisch-hills-about.png)
