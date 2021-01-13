@@ -17,37 +17,37 @@ For the backend we needed to build some interaction with a Mocked API. We were i
 
 With [MockApi](mockapi.io) we finally found a simple solution to `'GET' 'POST' 'PUT' 'DELETE'` contents of a JSON file via custom code within Bootstrap. The provide fake API endpoint was easy to implement but coding the method to CRUD our data presented a challenge. A disadvantage of this solution is that the starting data has to be manually reset after a user walks through the demonstrator website.
 
-`<div class="container">`
-        `<table class="table table-bordered table-striped">`
-            `<tbody id="myTable2">`
-            `</tbody>`
-        `</table>`
-        `<script>`
-            `var xmlhttp = new XMLHttpRequest();`
-            `xmlhttp.onreadystatechange = function () {`
-                `if (this.readyState == 4 && this.status == 200) {`
-                    `var myObj = JSON.parse(this.responseText);`
-                    `buildTable2(myObj);`
-                `}`
-            `};`
-            `xmlhttp.open("GET", "http://5fef42a7ba7b3f0017faeb3e.mockapi.io/main?id=1", true);`
-            `xmlhttp.send();`
+> <div class="container">
+        <table class="table table-bordered table-striped">
+            <tbody id="myTable2">
+            </tbody>
+        </table>
+        <script>
+            var xmlhttp = new XMLHttpRequest();
+            xmlhttp.onreadystatechange = function () {
+                if (this.readyState == 4 && this.status == 200) {
+                    var myObj = JSON.parse(this.responseText);
+                    buildTable2(myObj);
+                }
+            };
+            xmlhttp.open("GET", "http://5fef42a7ba7b3f0017faeb3e.mockapi.io/main?id=1", true);
+            xmlhttp.send();
 
-            `function buildTable2(data2) {`
-                `var table2 = document.getElementById('myTable2')`
+            function buildTable2(data2) {
+                var table2 = document.getElementById('myTable2')
 
                 
-                `for (var i = 0; i < 1; i++) {`
-                    `var row = `
-						``<tr>`
-							`<th>Date</th><td>${data2[i].date}</td>`
-							`<tr><th>Time</th><td>${data2[i].time}</td>`
-							`<tr><th>Court</th><td>${data2[i].court}</td>`
-						`</tr>`	`
+                for (var i = 0; i < 1; i++) {
+                    var row = 
+						`<tr>
+							<th>Date</th><td>${data2[i].date}</td>
+							<tr><th>Time</th><td>${data2[i].time}</td>
+							<tr><th>Court</th><td>${data2[i].court}</td>
+						</tr>`	
 					  
-                    `table2.innerHTML += row			`
+                    table2.innerHTML += row			
 					
-                `}`
-            `}`
-        `</script>`
-    `</div>`
+                }
+            }
+        </script>
+    </div>
