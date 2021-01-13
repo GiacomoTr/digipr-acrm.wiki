@@ -1,1 +1,1 @@
-We established our Design Model as a guideline for 
+We established our GUI Design Model as a guideline for the Bootstrap Design but also to aid in the logic of site structure and linkage.
