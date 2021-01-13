@@ -19,60 +19,60 @@ With [MockApi](mockapi.io) we finally found a simple solution to `'GET' 'POST' '
 
 ### Example for `GET` command on "My Reservations" page
 
-<div class="container">
-        <table class="table table-bordered table-striped">
-            <tbody id="myTable2">
-            </tbody>
-        </table>
-        <script>
-            var xmlhttp = new XMLHttpRequest();
-            xmlhttp.onreadystatechange = function () {
-                if (this.readyState == 4 && this.status == 200) {
-                    var myObj = JSON.parse(this.responseText);
-                    buildTable2(myObj);
-                }
-            };
-            xmlhttp.open("GET", "http://5fef42a7ba7b3f0017faeb3e.mockapi.io/main?id=1", true);
-            xmlhttp.send();
+> <div class="container">
+>         <table class="table table-bordered table-striped">
+>             <tbody id="myTable2">
+>             </tbody>
+>         </table>
+>         <script>
+>             var xmlhttp = new XMLHttpRequest();
+>             xmlhttp.onreadystatechange = function () {
+>                 if (this.readyState == 4 && this.status == 200) {
+>                     var myObj = JSON.parse(this.responseText);
+>                     buildTable2(myObj);
+>                 }
+>             };
+>             xmlhttp.open("GET", "http://5fef42a7ba7b3f0017faeb3e.mockapi.io/main?id=1", true);
+>             xmlhttp.send();
 
-            function buildTable2(data2) {
-                var table2 = document.getElementById('myTable2')
+>             function buildTable2(data2) {
+>                 var table2 = document.getElementById('myTable2')
 
-                
-                for (var i = 0; i < 1; i++) {
-                    var row = 
-						`<tr>
-							<th>Date</th><td>${data2[i].date}</td>
-							<tr><th>Time</th><td>${data2[i].time}</td>
-							<tr><th>Court</th><td>${data2[i].court}</td>
-						</tr>`	
-					  
-                    table2.innerHTML += row			
-					
-                }
-            }
-        </script>
-    </div>
+>                 
+>                 for (var i = 0; i < 1; i++) {
+>                     var row = 
+> 						`<tr>
+> 							<th>Date</th><td>${data2[i].date}</td>
+> 							<tr><th>Time</th><td>${data2[i].time}</td>
+> 							<tr><th>Court</th><td>${data2[i].court}</td>
+> 						</tr>`	
+> 					  
+>                     table2.innerHTML += row			
+> 					
+>                 }
+>             }
+>         </script>
+>     </div>
 
 ***
 
 ### Example for `DELETE` and `PUT` commands on "My Reservations" Page (OnBtnClick
-<a class="btn btn-primary" onclick="cancellation(); cancellation2()" role="button">Cancel Reservation</a>
-        <script>
-        function cancellation () {	
-					var xmlhttp = new XMLHttpRequest();
-					xmlhttp.open("DELETE", "https://5fef42a7ba7b3f0017faeb3e.mockapi.io/main/1", true);
-					xmlhttp.send();           
-                     }
-        function cancellation2 () {	
-		            var xmlhttp = new XMLHttpRequest();
-		            var params = 'date='+'11.03.2021'+'&time='+'11H00'+'&court='+'1';
+> <a class="btn btn-primary" onclick="cancellation(); cancellation2()" role="button">Cancel Reservation</a>
+>         <script>
+>         function cancellation () {	
+> 					var xmlhttp = new XMLHttpRequest();
+> 					xmlhttp.open("DELETE", "https://5fef42a7ba7b3f0017faeb3e.mockapi.io/main/1", true);
+> 					xmlhttp.send();           
+>                      }
+>         function cancellation2 () {	
+> 		            var xmlhttp = new XMLHttpRequest();
+> 		            var params = 'date='+'11.03.2021'+'&time='+'11H00'+'&court='+'1';
 
-		            xmlhttp.open('PUT', 'http://5fef42a7ba7b3f0017faeb3e.mockapi.io/cancelled/1', true);
-		            xmlhttp.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+> 		            xmlhttp.open('PUT', 'http://5fef42a7ba7b3f0017faeb3e.mockapi.io/cancelled/1', true);
+> 		            xmlhttp.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
 
-	
-xmlhttp.send(params);
-window.open("4 - Cancellation Confirmation.html")
-        }
-        </script>
+> 	
+> xmlhttp.send(params);
+> window.open("4 - Cancellation Confirmation.html")
+>         }
+>         </script>
