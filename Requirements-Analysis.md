@@ -19,7 +19,7 @@ With [MockApi](mockapi.io) we finally found a simple solution to `'GET' 'POST' '
 
 ### Example for `GET` command on "My Reservations" page
 
-> <div class="container">
+<div class="container">
         <table class="table table-bordered table-striped">
             <tbody id="myTable2">
             </tbody>
@@ -57,7 +57,7 @@ With [MockApi](mockapi.io) we finally found a simple solution to `'GET' 'POST' '
 ***
 
 ### Example for `DELETE` and `PUT` commands on "My Reservations" Page (OnBtnClick
-> <a class="btn btn-primary" onclick="cancellation(); cancellation2()" role="button">Cancel Reservation</a>
+<a class="btn btn-primary" onclick="cancellation(); cancellation2()" role="button">Cancel Reservation</a>
         <script>
         function cancellation () {	
 					var xmlhttp = new XMLHttpRequest();
