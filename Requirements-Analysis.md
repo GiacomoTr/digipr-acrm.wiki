@@ -8,6 +8,9 @@ To build the frontend, the class was introduced to Bootstrap. This framework was
 
 In our case, Bootstrap was used within the software [Bootstrap Studio](https://bootstrapstudio.io/) to create different HTML pages and link them to one another. Many components from the Bootstrap Library were adapted and the design was defined using style sheets.
 
+Our Bootstrap Design can be found here:
+* design/Tennis Club.bsdesign
+
 ### Backend / Mock API
 
 For the backend we needed to build some interaction with a Mocked API. We were introduced to a variety of different API mocking solutions and even discussed an alternative of using a more visual automation workflow on platforms like [Integromat](https://www.integromat.com/en/) or [Zapier](https://zapier.com/). 
