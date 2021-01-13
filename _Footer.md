@@ -1,0 +1,1 @@
+Tufan Basaran / Lukas Kipfer / Jeannine Messerli / Giacomo Travaglione for FHNW BIT 2021
