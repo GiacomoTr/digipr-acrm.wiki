@@ -9,7 +9,7 @@ To build the frontend, the class was introduced to Bootstrap. This framework was
 In our case, Bootstrap was used within the software [Bootstrap Studio](https://bootstrapstudio.io/) to create different HTML pages and link them to one another. Many components from the Bootstrap Library were adapted and the design was defined using style sheets.
 
 Our Bootstrap Design can be found here:
-* design/Tennis Club.bsdesign
+* [Tennis Club Design ](design/Tennis Club.bsdesign)
 
 ### Backend / Mock API
 
